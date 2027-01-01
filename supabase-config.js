@@ -1,1 +1,82 @@
-const a0_0x28c885=a0_0x4a05;function a0_0x4a05(_0x1696f2,_0x180804){_0x1696f2=_0x1696f2-0x6f;const _0x1b2657=a0_0x1b26();let _0x4a05ee=_0x1b2657[_0x1696f2];return _0x4a05ee;}function a0_0x1b26(){const _0x550857=['/Vaztoodix.com-/','pathname','url','trim','https:','protocol','supabase','location','42fhaeDG','search','endsWith','index.html','1757082eCdriU','27JgolNE','hostname','15223890QEzTgR','concat','github.io','=;\x20Max-Age=0;\x20Path=/;\x20SameSite=Lax','2402272efIDEm','5627530ehKwTQ','8480565xDzbiV','VOTRE-PROJET','4VDIxux','cookie','length',';\x20Secure','startsWith','70454RNizJQ','https://24vaztoodix24-lang.github.io','indexOf','VazCookies','VAZ_SUPABASE_CONFIG','124873ypWGDD'];a0_0x1b26=function(){return _0x550857;};return a0_0x1b26();}(function(_0x3f877b,_0x242cd6){const _0x557ef1=a0_0x4a05,_0x590f22=_0x3f877b();while(!![]){try{const _0x1b730a=parseInt(_0x557ef1(0x81))/0x1*(-parseInt(_0x557ef1(0x90))/0x2)+-parseInt(_0x557ef1(0x80))/0x3*(-parseInt(_0x557ef1(0x8b))/0x4)+parseInt(_0x557ef1(0x88))/0x5+parseInt(_0x557ef1(0x7c))/0x6*(parseInt(_0x557ef1(0x73))/0x7)+parseInt(_0x557ef1(0x87))/0x8+parseInt(_0x557ef1(0x89))/0x9+-parseInt(_0x557ef1(0x83))/0xa;if(_0x1b730a===_0x242cd6)break;else _0x590f22['push'](_0x590f22['shift']());}catch(_0x12eb23){_0x590f22['push'](_0x590f22['shift']());}}}(a0_0x1b26,0x93bc4),window[a0_0x28c885(0x72)]={'url':'https://xoxxpxjhiqesxhwrudii.supabase.co','anonKey':'sb_publishable_iChK6_lLE7rB2gU6rUPiuQ_XxaeyZdo','siteOrigin':'https://24vaztoodix24-lang.github.io','basePath':a0_0x28c885(0x74),'tableProfiles':'profiles','tableCards':'community_cards','tablePrefs':'user_preferences','defaultRedirect':a0_0x28c885(0x7f)},window[a0_0x28c885(0x71)]=(function(){function _0x2cafdb(_0x4f2d51,_0x4a3e84,_0x22ac55=0x1e){const _0x512e3a=a0_0x4a05,_0x4acce4=_0x22ac55*0x15180,_0x2f55c8=window['location'][_0x512e3a(0x79)]===_0x512e3a(0x78)?_0x512e3a(0x8e):'';document['cookie']=''[_0x512e3a(0x84)](encodeURIComponent(_0x4f2d51),'=')['concat'](encodeURIComponent(String(_0x4a3e84)),';\x20Max-Age=')['concat'](_0x4acce4,';\x20Path=/;\x20SameSite=Lax')[_0x512e3a(0x84)](_0x2f55c8);}function _0x509823(_0x353168){const _0x5ca835=a0_0x4a05,_0x2888eb=encodeURIComponent(_0x353168)+'=',_0x1b161d=document['cookie']?document[_0x5ca835(0x8c)]['split'](';\x20'):[];for(const _0x586fb8 of _0x1b161d){if(_0x586fb8[_0x5ca835(0x70)](_0x2888eb)===0x0)return decodeURIComponent(_0x586fb8['slice'](_0x2888eb['length']));}return null;}function _0x261114(_0x312bed){const _0x3b72e8=a0_0x4a05;document['cookie']=''['concat'](encodeURIComponent(_0x312bed),_0x3b72e8(0x86));}return{'setCookie':_0x2cafdb,'getCookie':_0x509823,'deleteCookie':_0x261114};}()),window['VazClient']=(function(){let _0x1f163e=null;function _0x511436(){const _0x5f53fb=a0_0x4a05;if(_0x1f163e)return _0x1f163e;const _0x3f69b1=window[_0x5f53fb(0x72)]||{};if(!window['supabase']||!_0x3f69b1[_0x5f53fb(0x76)]||!_0x3f69b1['anonKey']||_0x3f69b1['url']['includes'](_0x5f53fb(0x8a)))return null;return _0x1f163e=window[_0x5f53fb(0x7a)]['createClient'](_0x3f69b1['url'],_0x3f69b1['anonKey'],{'auth':{'persistSession':!![],'autoRefreshToken':!![],'detectSessionInUrl':!![]}}),_0x1f163e;}function _0x31f4b3(){const _0x20a659=a0_0x4a05,_0x515eb6=window[_0x20a659(0x72)]||{};if(window[_0x20a659(0x7b)][_0x20a659(0x82)]&&window['location'][_0x20a659(0x82)]['endsWith'](_0x20a659(0x85))){const _0x337c8a=window[_0x20a659(0x7b)]['origin'],_0x2b90a8=window['location'][_0x20a659(0x75)]['split']('/')['filter'](Boolean),_0xf70161=_0x2b90a8[_0x20a659(0x8d)]>0x0?'/'['concat'](_0x2b90a8[0x0],'/'):'/';return''[_0x20a659(0x84)](_0x337c8a)[_0x20a659(0x84)](_0xf70161);}const _0x4f6539=(_0x515eb6['siteOrigin']||_0x20a659(0x6f))['replace'](/\/+$/,'');let _0x215f17=_0x515eb6['basePath']||_0x20a659(0x74);if(!_0x215f17[_0x20a659(0x8f)]('/'))_0x215f17='/'+_0x215f17;if(!_0x215f17[_0x20a659(0x7e)]('/'))_0x215f17=_0x215f17+'/';return''[_0x20a659(0x84)](_0x4f6539)['concat'](_0x215f17);}function _0x1fb2ae(){const _0x14e468=a0_0x4a05,_0x19f868=new URLSearchParams(window[_0x14e468(0x7b)][_0x14e468(0x7d)]),_0x2a082d=(_0x19f868['get']('next')||'')[_0x14e468(0x77)](),_0x42988c=window[_0x14e468(0x72)]&&window['VAZ_SUPABASE_CONFIG']['defaultRedirect']||'index.html';if(!_0x2a082d||_0x2a082d[_0x14e468(0x8f)]('http')||_0x2a082d[_0x14e468(0x8f)]('//')||_0x2a082d['includes'](':'))return _0x42988c;return _0x2a082d;}return{'getClient':_0x511436,'getSiteBaseUrl':_0x31f4b3,'getSafeNextUrl':_0x1fb2ae};}()));
+window.VAZ_SUPABASE_CONFIG = {
+  url: "https://xoxxpxjhiqesxhwrudii.supabase.co",
+  anonKey: "sb_publishable_iChK6_lLE7rB2gU6rUPiuQ_XxaeyZdo",
+  siteOrigin: "https://24vaztoodix24-lang.github.io",
+  basePath: "/Vaztoodix.com-/",
+  tableProfiles: "profiles",
+  tableCards: "community_cards",
+  tablePrefs: "user_preferences",
+  defaultRedirect: "index.html"
+};
+
+window.VazCookies = (function () {
+  function setCookie(name, value, days = 30) {
+    const maxAge = days * 86400;
+    const secure = window.location.protocol === "https:" ? "; Secure" : "";
+    document.cookie = `${encodeURIComponent(name)}=${encodeURIComponent(String(value))}; Max-Age=${maxAge}; Path=/; SameSite=Lax${secure}`;
+  }
+
+  function getCookie(name) {
+    const target = encodeURIComponent(name) + "=";
+    const parts = document.cookie ? document.cookie.split("; ") : [];
+    for (const part of parts) {
+      if (part.indexOf(target) === 0) {
+        return decodeURIComponent(part.slice(target.length));
+      }
+    }
+    return null;
+  }
+
+  function deleteCookie(name) {
+    document.cookie = `${encodeURIComponent(name)}=; Max-Age=0; Path=/; SameSite=Lax`;
+  }
+
+  return { setCookie, getCookie, deleteCookie };
+})();
+
+window.VazClient = (function () {
+  let clientInstance = null;
+
+  function getClient() {
+    if (clientInstance) return clientInstance;
+    const cfg = window.VAZ_SUPABASE_CONFIG || {};
+    if (!window.supabase || !cfg.url || !cfg.anonKey || cfg.url.includes("VOTRE-PROJET")) {
+      return null;
+    }
+    clientInstance = window.supabase.createClient(cfg.url, cfg.anonKey, {
+      auth: {
+        persistSession: true,
+        autoRefreshToken: true,
+        detectSessionInUrl: true
+      }
+    });
+    return clientInstance;
+  }
+
+  function getSiteBaseUrl() {
+    const cfg = window.VAZ_SUPABASE_CONFIG || {};
+    if (window.location.hostname && window.location.hostname.endsWith("github.io")) {
+      const origin = window.location.origin;
+      const parts = window.location.pathname.split("/").filter(Boolean);
+      const repoFolder = parts.length > 0 ? `/${parts[0]}/` : "/";
+      return `${origin}${repoFolder}`;
+    }
+    const origin = (cfg.siteOrigin || "https://24vaztoodix24-lang.github.io").replace(/\/+$/, "");
+    let base = cfg.basePath || "/Vaztoodix.com-/";
+    if (!base.startsWith("/")) base = "/" + base;
+    if (!base.endsWith("/")) base = base + "/";
+    return `${origin}${base}`;
+  }
+
+  function getSafeNextUrl() {
+    const params = new URLSearchParams(window.location.search);
+    const rawNext = (params.get("next") || "").trim();
+    const fallback = (window.VAZ_SUPABASE_CONFIG && window.VAZ_SUPABASE_CONFIG.defaultRedirect) || "index.html";
+    if (!rawNext || rawNext.startsWith("http") || rawNext.startsWith("//") || rawNext.includes(":")) {
+      return fallback;
+    }
+    return rawNext;
+  }
+
+  return { getClient, getSiteBaseUrl, getSafeNextUrl };
+})();

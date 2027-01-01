@@ -1,1 +1,200 @@
-function a0_0x7cb8(){const _0x5d38ff=['pages/','\x0a\x20\x20\x20\x20\x20\x20<div\x20class=\x22vaz-drawer-top\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20<button\x20type=\x22button\x22\x20class=\x22vaz-drawer-close\x22\x20id=\x22vazDrawerClose\x22\x20aria-label=\x22Fermer\x20le\x20menu\x22>✕</button>\x0a\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22vaz-drawer-brand\x22>VAZTOODIX\x20<span>RE</span></div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20<div\x20style=\x22width:40px;\x22></div>\x0a\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20<div\x20class=\x22vaz-drawer-list\x22>','click','6502364RUaEJG','querySelectorAll','219042BHHohA','className','Windows','Termux','mods.html','</span></a>','</div>\x0a\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20','head','54184plaCZh','../','20aCNAsz','position','Accueil','icon','25542wySeca','classList','test','switch.html','Gratuits\x20(Free)','670DJoSBi','dataset','pathname','communaute.html#linux','99998','Outils\x20RE','#btnMenu','communaute.html?sort=popular','258vfNHLh','fixed','764744ewYdwD','Top\x20&\x20Tendances','vazDrawerOverlay','Android','index.html','vazMenuBtn','.hamburger','script[src*=\x22../scripts/community-cards.js\x22]','#vazMenuBtn','appendChild','hidden','IDEs','add','</div>\x0a\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20<div\x20class=\x22vaz-drawer-section\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22vaz-drawer-section-title\x22><span\x20class=\x22vaz-dot\x20gold\x22></span>\x20Filtres\x20rapides\x20itch.io</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22vaz-drawer-list\x22>','🏴‍☠️','createElement','\x22><span\x20class=\x22vaz-drawer-ico\x22>','83404hXmimG','join','2GmuUkl','communaute.html#android','vaz-ankermenu-style','ia.html','startsWith','vaz-burger-btn','overflow','style','button','zIndex','stopPropagation','title','getElementById','vazMenuBound','label','9072MNEMvr','#vazDrawerClose','\x0a\x20\x20\x20\x20\x20\x20.vaz-drawer-overlay\x20{\x0a\x20\x20\x20\x20\x20\x20\x20\x20position:\x20fixed;\x20inset:\x200;\x20background:\x20#070914;\x20z-index:\x2099999;\x0a\x20\x20\x20\x20\x20\x20\x20\x20display:\x20none;\x20flex-direction:\x20column;\x20padding:\x2016px\x2020px\x2032px;\x0a\x20\x20\x20\x20\x20\x20\x20\x20overflow-y:\x20auto;\x20color:\x20#f0f2f8;\x0a\x20\x20\x20\x20\x20\x20\x20\x20font-family:\x20\x27Segoe\x20UI\x27,\x20-apple-system,\x20BlinkMacSystemFont,\x20sans-serif;\x0a\x20\x20\x20\x20\x20\x20}\x0a\x20\x20\x20\x20\x20\x20.vaz-drawer-overlay.open\x20{\x20display:\x20flex;\x20}\x0a\x20\x20\x20\x20\x20\x20.vaz-drawer-top\x20{\x0a\x20\x20\x20\x20\x20\x20\x20\x20display:\x20flex;\x20align-items:\x20center;\x20justify-content:\x20space-between;\x0a\x20\x20\x20\x20\x20\x20\x20\x20padding-bottom:\x2018px;\x20border-bottom:\x201px\x20solid\x20rgba(255,255,255,0.08);\x0a\x20\x20\x20\x20\x20\x20\x20\x20margin-bottom:\x2014px;\x0a\x20\x20\x20\x20\x20\x20}\x0a\x20\x20\x20\x20\x20\x20.vaz-drawer-brand\x20{\x0a\x20\x20\x20\x20\x20\x20\x20\x20display:\x20flex;\x20align-items:\x20center;\x20gap:\x2010px;\x0a\x20\x20\x20\x20\x20\x20\x20\x20font-weight:\x20900;\x20font-size:\x2018px;\x20letter-spacing:\x200.04em;\x20color:\x20#fff;\x0a\x20\x20\x20\x20\x20\x20}\x0a\x20\x20\x20\x20\x20\x20.vaz-drawer-brand\x20span\x20{\x20color:\x20#ffd700;\x20}\x0a\x20\x20\x20\x20\x20\x20.vaz-drawer-close\x20{\x0a\x20\x20\x20\x20\x20\x20\x20\x20width:\x2040px;\x20height:\x2040px;\x20border-radius:\x2010px;\x0a\x20\x20\x20\x20\x20\x20\x20\x20border:\x201px\x20solid\x20rgba(255,255,255,0.14);\x20background:\x20rgba(255,255,255,0.06);\x0a\x20\x20\x20\x20\x20\x20\x20\x20color:\x20#fff;\x20font-size:\x2020px;\x20cursor:\x20pointer;\x0a\x20\x20\x20\x20\x20\x20\x20\x20display:\x20flex;\x20align-items:\x20center;\x20justify-content:\x20center;\x0a\x20\x20\x20\x20\x20\x20}\x0a\x20\x20\x20\x20\x20\x20.vaz-drawer-list\x20{\x20display:\x20flex;\x20flex-direction:\x20column;\x20gap:\x206px;\x20}\x0a\x20\x20\x20\x20\x20\x20.vaz-drawer-link\x20{\x0a\x20\x20\x20\x20\x20\x20\x20\x20display:\x20flex;\x20align-items:\x20center;\x20gap:\x2014px;\x20padding:\x2012px\x2010px;\x0a\x20\x20\x20\x20\x20\x20\x20\x20border-radius:\x2010px;\x20color:\x20#d6daea;\x20text-decoration:\x20none;\x0a\x20\x20\x20\x20\x20\x20\x20\x20font-size:\x2016px;\x20font-weight:\x20600;\x20transition:\x20background\x200.15s,\x20color\x200.15s;\x0a\x20\x20\x20\x20\x20\x20}\x0a\x20\x20\x20\x20\x20\x20.vaz-drawer-link:hover,\x20.vaz-drawer-link:active\x20{\x0a\x20\x20\x20\x20\x20\x20\x20\x20background:\x20rgba(255,215,0,0.1);\x20color:\x20#ffd700;\x0a\x20\x20\x20\x20\x20\x20}\x0a\x20\x20\x20\x20\x20\x20.vaz-drawer-ico\x20{\x20width:\x2024px;\x20text-align:\x20center;\x20font-size:\x2017px;\x20}\x0a\x20\x20\x20\x20\x20\x20.vaz-drawer-section\x20{\x0a\x20\x20\x20\x20\x20\x20\x20\x20margin-top:\x2020px;\x20padding-top:\x2016px;\x0a\x20\x20\x20\x20\x20\x20\x20\x20border-top:\x201px\x20solid\x20rgba(255,255,255,0.08);\x0a\x20\x20\x20\x20\x20\x20}\x0a\x20\x20\x20\x20\x20\x20.vaz-drawer-section-title\x20{\x0a\x20\x20\x20\x20\x20\x20\x20\x20display:\x20flex;\x20align-items:\x20center;\x20gap:\x208px;\x0a\x20\x20\x20\x20\x20\x20\x20\x20font-size:\x2014px;\x20font-weight:\x20700;\x20color:\x20#fff;\x0a\x20\x20\x20\x20\x20\x20\x20\x20margin-bottom:\x2010px;\x20padding-left:\x206px;\x0a\x20\x20\x20\x20\x20\x20}\x0a\x20\x20\x20\x20\x20\x20.vaz-dot\x20{\x20width:\x208px;\x20height:\x208px;\x20border-radius:\x2050%;\x20background:\x20#3b82f6;\x20display:\x20inline-block;\x20}\x0a\x20\x20\x20\x20\x20\x20.vaz-dot.gold\x20{\x20background:\x20#ffd700;\x20}\x0a\x20\x20\x20\x20\x20\x20.vaz-burger-btn\x20{\x0a\x20\x20\x20\x20\x20\x20\x20\x20width:\x2032px;\x20height:\x2032px;\x20min-width:\x2032px;\x20border-radius:\x208px;\x0a\x20\x20\x20\x20\x20\x20\x20\x20border:\x201px\x20solid\x20rgba(255,215,0,0.45);\x20background:\x20rgba(255,215,0,0.12);\x0a\x20\x20\x20\x20\x20\x20\x20\x20color:\x20#ffd700;\x20font-size:\x2017px;\x20line-height:\x201;\x20cursor:\x20pointer;\x0a\x20\x20\x20\x20\x20\x20\x20\x20display:\x20inline-flex;\x20align-items:\x20center;\x20justify-content:\x20center;\x0a\x20\x20\x20\x20\x20\x20\x20\x20flex-shrink:\x200;\x20z-index:\x2010007;\x0a\x20\x20\x20\x20\x20\x20}\x0a\x20\x20\x20\x20','concat','prepend','communaute.html#free'];a0_0x7cb8=function(){return _0x5d38ff;};return a0_0x7cb8();}function a0_0x1093(_0x56c093,_0x5e85dc){_0x56c093=_0x56c093-0x11e;const _0x7cb8e1=a0_0x7cb8();let _0x1093ef=_0x7cb8e1[_0x56c093];return _0x1093ef;}(function(_0x15a883,_0x15b66a){const _0x5036e6=a0_0x1093,_0x3dae15=_0x15a883();while(!![]){try{const _0x2e0c3b=-parseInt(_0x5036e6(0x153))/0x1+-parseInt(_0x5036e6(0x131))/0x2*(parseInt(_0x5036e6(0x14b))/0x3)+-parseInt(_0x5036e6(0x12f))/0x4*(parseInt(_0x5036e6(0x155))/0x5)+-parseInt(_0x5036e6(0x166))/0x6*(-parseInt(_0x5036e6(0x140))/0x7)+-parseInt(_0x5036e6(0x11e))/0x8+parseInt(_0x5036e6(0x159))/0x9*(-parseInt(_0x5036e6(0x15e))/0xa)+parseInt(_0x5036e6(0x149))/0xb;if(_0x2e0c3b===_0x15b66a)break;else _0x3dae15['push'](_0x3dae15['shift']());}catch(_0x52aa91){_0x3dae15['push'](_0x3dae15['shift']());}}}(a0_0x7cb8,0x24bef),(function(){const _0x507e7a=a0_0x1093;function _0x4e0941(){const _0x5d0fea=a0_0x1093;return/\/pages\/[^/]*$/i['test'](window['location'][_0x5d0fea(0x160)]['replace'](/\\/g,'/'))||document['querySelector'](_0x5d0fea(0x125))!==null;}function _0x1c0d66(_0x4be315){const _0x170974=a0_0x1093,_0xd1e8d6=String(_0x4be315||'')['trim']();if(!_0xd1e8d6||/^https?:\/\//i[_0x170974(0x15b)](_0xd1e8d6)||_0xd1e8d6['startsWith']('#'))return _0xd1e8d6;const _0x4283e2=_0x4e0941();if(_0xd1e8d6===_0x170974(0x122))return _0x4283e2?'../index.html':'index.html';if(_0xd1e8d6[_0x170974(0x135)]('pages/'))return _0x4283e2?_0xd1e8d6['slice'](0x6):_0xd1e8d6;if(_0xd1e8d6['startsWith'](_0x170974(0x154)))return _0xd1e8d6;return _0x4283e2?_0xd1e8d6:_0x170974(0x146)['concat'](_0xd1e8d6);}const _0x2b86b9=[{'icon':'🏠','label':_0x507e7a(0x157),'href':'index.html'},{'icon':'🎮','label':'Communauté\x20(itch.io)','href':'communaute.html'},{'icon':'🔥','label':_0x507e7a(0x11f),'href':_0x507e7a(0x165)}],_0x423512=[{'icon':'🟣','label':'Mods\x20&\x20APK','href':_0x507e7a(0x14f)},{'icon':'🔧','label':_0x507e7a(0x163),'href':'outils.html'},{'icon':_0x507e7a(0x12c),'label':'Pirate','href':_0x507e7a(0x15c)},{'icon':'🔴','label':'Lua\x20&\x20Cheats','href':'lua-cheats.html'},{'icon':'📱','label':_0x507e7a(0x14e),'href':'termux.html'},{'icon':'🐧','label':'Linux','href':'linux.html'},{'icon':'🤖','label':'IA\x20&\x20MCP','href':_0x507e7a(0x134)},{'icon':'💻','label':_0x507e7a(0x129),'href':'ides.html'},{'icon':'👤','label':'Mon\x20Compte','href':'compte.html'}],_0xcecc3=[{'icon':'🌐','label':'Play\x20in\x20browser','href':'communaute.html#web'},{'icon':'🪟','label':_0x507e7a(0x14d),'href':'communaute.html#windows'},{'icon':'🐧','label':'Linux','href':_0x507e7a(0x161)},{'icon':'🤖','label':_0x507e7a(0x121),'href':_0x507e7a(0x132)},{'icon':'★','label':_0x507e7a(0x15d),'href':_0x507e7a(0x145)}];function _0x5a7375(){const _0x166683=_0x507e7a;if(document[_0x166683(0x13d)](_0x166683(0x133)))return;const _0x2f1e53=document['createElement']('style');_0x2f1e53['id']='vaz-ankermenu-style',_0x2f1e53['textContent']=_0x166683(0x142),document[_0x166683(0x152)]['appendChild'](_0x2f1e53);}function _0x5510f7(_0x426dc7){const _0x311ac0=_0x507e7a;return _0x426dc7['map'](_0x2a8cc7=>'<a\x20class=\x22vaz-drawer-link\x22\x20href=\x22'[_0x311ac0(0x143)](_0x1c0d66(_0x2a8cc7['href']),_0x311ac0(0x12e))['concat'](_0x2a8cc7[_0x311ac0(0x158)],'</span><span>')['concat'](_0x2a8cc7[_0x311ac0(0x13f)],_0x311ac0(0x150)))[_0x311ac0(0x130)]('');}function _0x3d816f(){const _0x49e225=_0x507e7a,_0x5938ce=document[_0x49e225(0x13d)](_0x49e225(0x120));if(_0x5938ce)return _0x5938ce;const _0x7b70f1=document[_0x49e225(0x12d)]('div');return _0x7b70f1['id']=_0x49e225(0x120),_0x7b70f1[_0x49e225(0x14c)]='vaz-drawer-overlay',_0x7b70f1['innerHTML']=_0x49e225(0x147)[_0x49e225(0x143)](_0x5510f7(_0x2b86b9),'</div>\x0a\x20\x20\x20\x20\x20\x20<div\x20class=\x22vaz-drawer-section\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22vaz-drawer-section-title\x22><span\x20class=\x22vaz-dot\x22></span>\x20Rubriques</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22vaz-drawer-list\x22>')['concat'](_0x5510f7(_0x423512),_0x49e225(0x12b))['concat'](_0x5510f7(_0xcecc3),_0x49e225(0x151)),document['body']['appendChild'](_0x7b70f1),_0x7b70f1['querySelector'](_0x49e225(0x141))['addEventListener'](_0x49e225(0x148),()=>{const _0x31eb31=_0x49e225;_0x7b70f1[_0x31eb31(0x15a)]['remove']('open'),document['body'][_0x31eb31(0x138)][_0x31eb31(0x137)]='';}),_0x7b70f1;}function _0x109fe3(){const _0x3c965c=_0x507e7a,_0x24851f=_0x3d816f();_0x24851f[_0x3c965c(0x15a)][_0x3c965c(0x12a)]('open'),document['body']['style'][_0x3c965c(0x137)]=_0x3c965c(0x128);}function _0x12d167(){const _0x3429b2=_0x507e7a;if(document['getElementById'](_0x3429b2(0x123)))return;const _0x459499=document['querySelector']('.header-actions'),_0x105f05=document['createElement'](_0x3429b2(0x139));_0x105f05['type']=_0x3429b2(0x139),_0x105f05['id']='vazMenuBtn',_0x105f05[_0x3429b2(0x14c)]=_0x3429b2(0x136),_0x105f05[_0x3429b2(0x13c)]='Menu',_0x105f05['setAttribute']('aria-label','Ouvrir\x20le\x20menu'),_0x105f05['textContent']='☰',_0x459499?_0x459499[_0x3429b2(0x144)](_0x105f05):(_0x105f05['style'][_0x3429b2(0x156)]=_0x3429b2(0x167),_0x105f05[_0x3429b2(0x138)]['top']='10px',_0x105f05['style']['right']='10px',_0x105f05[_0x3429b2(0x138)][_0x3429b2(0x13a)]=_0x3429b2(0x162),document['body'][_0x3429b2(0x127)](_0x105f05));}function _0x3c88b6(){const _0x53742e=_0x507e7a;_0x12d167();const _0x59994c=[_0x53742e(0x126),_0x53742e(0x164),_0x53742e(0x124),'.menu-btn','[data-vaz-menu]'];_0x59994c['forEach'](_0xcade3c=>{const _0x3e0252=_0x53742e;document[_0x3e0252(0x14a)](_0xcade3c)['forEach'](_0x40b7be=>{const _0x21b9cb=_0x3e0252;if(_0x40b7be[_0x21b9cb(0x15f)]['vazMenuBound'])return;_0x40b7be[_0x21b9cb(0x15f)][_0x21b9cb(0x13e)]='1',_0x40b7be['addEventListener']('click',_0x491c5d=>{const _0x166820=_0x21b9cb;_0x491c5d['preventDefault'](),_0x491c5d[_0x166820(0x13b)](),_0x109fe3();});});});}function _0x4c8b83(){_0x5a7375(),_0x3d816f(),_0x3c88b6();}document['readyState']==='loading'?document['addEventListener']('DOMContentLoaded',_0x4c8b83):_0x4c8b83();}()));
+(function () {
+  function isInPagesDir() {
+    return /\/pages\/[^/]*$/i.test(window.location.pathname.replace(/\\/g, "/")) ||
+      document.querySelector('script[src*="../scripts/community-cards.js"]') !== null;
+  }
+
+  function resolveUrl(href) {
+    const clean = String(href || "").trim();
+    if (!clean || /^https?:\/\//i.test(clean) || clean.startsWith("#")) return clean;
+    const inPages = isInPagesDir();
+    if (clean === "index.html") return inPages ? "../index.html" : "index.html";
+    if (clean.startsWith("pages/")) return inPages ? clean.slice(6) : clean;
+    if (clean.startsWith("../")) return clean;
+    return inPages ? clean : `pages/${clean}`;
+  }
+
+  const MAIN_LINKS = [
+    { icon: "🏠", label: "Accueil", href: "index.html" },
+    { icon: "🎮", label: "Communauté (itch.io)", href: "communaute.html" },
+    { icon: "🔥", label: "Top & Tendances", href: "communaute.html?sort=popular" }
+  ];
+
+  const SECTION_LINKS = [
+    { icon: "🟣", label: "Mods & APK", href: "mods.html" },
+    { icon: "🔧", label: "Outils RE", href: "outils.html" },
+    { icon: "🏴‍☠️", label: "Pirate", href: "switch.html" },
+    { icon: "🔴", label: "Lua & Cheats", href: "lua-cheats.html" },
+    { icon: "📱", label: "Termux", href: "termux.html" },
+    { icon: "🐧", label: "Linux", href: "linux.html" },
+    { icon: "🤖", label: "IA & MCP", href: "ia.html" },
+    { icon: "💻", label: "IDEs", href: "ides.html" },
+    { icon: "👤", label: "Mon Compte", href: "compte.html" }
+  ];
+
+  const QUICK_FILTERS = [
+    { icon: "🌐", label: "Play in browser", href: "communaute.html#web" },
+    { icon: "🪟", label: "Windows", href: "communaute.html#windows" },
+    { icon: "🐧", label: "Linux", href: "communaute.html#linux" },
+    { icon: "🤖", label: "Android", href: "communaute.html#android" },
+    { icon: "★", label: "Gratuits (Free)", href: "communaute.html#free" }
+  ];
+
+  function injectStyles() {
+    if (document.getElementById("vaz-ankermenu-style")) return;
+    const style = document.createElement("style");
+    style.id = "vaz-ankermenu-style";
+    style.textContent = `
+      .vaz-drawer-overlay {
+        position: fixed; inset: 0; background: #070914; z-index: 99999;
+        display: none; flex-direction: column; padding: 16px 20px 32px;
+        overflow-y: auto; color: #f0f2f8;
+        font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+      }
+      .vaz-drawer-overlay.open { display: flex; }
+      .vaz-drawer-top {
+        display: flex; align-items: center; justify-content: space-between;
+        padding-bottom: 18px; border-bottom: 1px solid rgba(255,255,255,0.08);
+        margin-bottom: 14px;
+      }
+      .vaz-drawer-brand {
+        display: flex; align-items: center; gap: 10px;
+        font-weight: 900; font-size: 18px; letter-spacing: 0.04em; color: #fff;
+      }
+      .vaz-drawer-brand span { color: #ffd700; }
+      .vaz-drawer-close {
+        width: 40px; height: 40px; border-radius: 10px;
+        border: 1px solid rgba(255,255,255,0.14); background: rgba(255,255,255,0.06);
+        color: #fff; font-size: 20px; cursor: pointer;
+        display: flex; align-items: center; justify-content: center;
+      }
+      .vaz-drawer-list { display: flex; flex-direction: column; gap: 6px; }
+      .vaz-drawer-link {
+        display: flex; align-items: center; gap: 14px; padding: 12px 10px;
+        border-radius: 10px; color: #d6daea; text-decoration: none;
+        font-size: 16px; font-weight: 600; transition: background 0.15s, color 0.15s;
+      }
+      .vaz-drawer-link:hover, .vaz-drawer-link:active {
+        background: rgba(255,215,0,0.1); color: #ffd700;
+      }
+      .vaz-drawer-ico { width: 24px; text-align: center; font-size: 17px; }
+      .vaz-drawer-section {
+        margin-top: 20px; padding-top: 16px;
+        border-top: 1px solid rgba(255,255,255,0.08);
+      }
+      .vaz-drawer-section-title {
+        display: flex; align-items: center; gap: 8px;
+        font-size: 14px; font-weight: 700; color: #fff;
+        margin-bottom: 10px; padding-left: 6px;
+      }
+      .vaz-dot { width: 8px; height: 8px; border-radius: 50%; background: #3b82f6; display: inline-block; }
+      .vaz-dot.gold { background: #ffd700; }
+      .vaz-burger-btn {
+        width: 32px; height: 32px; min-width: 32px; border-radius: 8px;
+        border: 1px solid rgba(255,215,0,0.45); background: rgba(255,215,0,0.12);
+        color: #ffd700; font-size: 17px; line-height: 1; cursor: pointer;
+        display: inline-flex; align-items: center; justify-content: center;
+        flex-shrink: 0; z-index: 10007;
+      }
+    `;
+    document.head.appendChild(style);
+  }
+
+  function renderLinks(list) {
+    return list
+      .map(
+        (item) =>
+          `<a class="vaz-drawer-link" href="${resolveUrl(item.href)}"><span class="vaz-drawer-ico">${item.icon}</span><span>${item.label}</span></a>`
+      )
+      .join("");
+  }
+
+  function ensureDrawer() {
+    const existing = document.getElementById("vazDrawerOverlay");
+    if (existing) return existing;
+
+    const overlay = document.createElement("div");
+    overlay.id = "vazDrawerOverlay";
+    overlay.className = "vaz-drawer-overlay";
+    overlay.innerHTML = `
+      <div class="vaz-drawer-top">
+        <button type="button" class="vaz-drawer-close" id="vazDrawerClose" aria-label="Fermer le menu">✕</button>
+        <div class="vaz-drawer-brand">VAZTOODIX <span>RE</span></div>
+        <div style="width:40px;"></div>
+      </div>
+      <div class="vaz-drawer-list">${renderLinks(MAIN_LINKS)}</div>
+      <div class="vaz-drawer-section">
+        <div class="vaz-drawer-section-title"><span class="vaz-dot"></span> Rubriques</div>
+        <div class="vaz-drawer-list">${renderLinks(SECTION_LINKS)}</div>
+      </div>
+      <div class="vaz-drawer-section">
+        <div class="vaz-drawer-section-title"><span class="vaz-dot gold"></span> Filtres rapides itch.io</div>
+        <div class="vaz-drawer-list">${renderLinks(QUICK_FILTERS)}</div>
+      </div>
+    `;
+    document.body.appendChild(overlay);
+
+    overlay.querySelector("#vazDrawerClose").addEventListener("click", () => {
+      overlay.classList.remove("open");
+      document.body.style.overflow = "";
+    });
+    return overlay;
+  }
+
+  function openDrawer() {
+    const drawer = ensureDrawer();
+    drawer.classList.add("open");
+    document.body.style.overflow = "hidden";
+  }
+
+  function ensureBurgerButton() {
+    if (document.getElementById("vazMenuBtn")) return;
+    const actions = document.querySelector(".header-actions");
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.id = "vazMenuBtn";
+    btn.className = "vaz-burger-btn";
+    btn.title = "Menu";
+    btn.setAttribute("aria-label", "Ouvrir le menu");
+    btn.textContent = "☰";
+
+    if (actions) {
+      actions.prepend(btn);
+    } else {
+      btn.style.position = "fixed";
+      btn.style.top = "10px";
+      btn.style.right = "10px";
+      btn.style.zIndex = "99998";
+      document.body.appendChild(btn);
+    }
+  }
+
+  function bindMenuTriggers() {
+    ensureBurgerButton();
+    const selectors = ["#vazMenuBtn", "#btnMenu", ".hamburger", ".menu-btn", "[data-vaz-menu]"];
+    selectors.forEach((sel) => {
+      document.querySelectorAll(sel).forEach((el) => {
+        if (el.dataset.vazMenuBound) return;
+        el.dataset.vazMenuBound = "1";
+        el.addEventListener("click", (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          openDrawer();
+        });
+      });
+    });
+  }
+
+  function init() {
+    injectStyles();
+    ensureDrawer();
+    bindMenuTriggers();
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();
+
